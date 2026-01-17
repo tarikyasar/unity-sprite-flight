@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 87308d196a2e04c39beb20b393ae741f
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - uiDocument: {instanceID: 0}
+  - explosionEffect: {instanceID: 0}
+  - bounceEffectPrefab: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
